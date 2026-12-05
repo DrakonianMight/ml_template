@@ -1,0 +1,21 @@
+name: synthetic-demo
+data:
+  path: null
+  delta_table_uri: null
+  delta_version: null
+  timestamp_column: timestamp
+  target_column: target
+  group_column: series_id
+  lags: [1, 2, 3, 7]
+training:
+  train_fraction: 0.7
+  validation_fraction: 0.15
+  random_seed: 42
+  model: random_forest
+tracking:
+  enabled: false
+  experiment_name: timeseries-ml-template
+  tracking_uri: ./mlruns
+  registry_uri: null
+  registered_model_name: null
+output_dir: artifacts/demo
